@@ -7,7 +7,7 @@ aiosqlite==0.22.1
 pydantic==2.14.3
 pydantic-settings==2.16.3
 python-dotenv==1.2.4
-markdown==3.11.3
+markdown==3.11.4
 weasyprint==70.0
 xhtml2pdf==0.2.28
 TTS==0.22.0
