@@ -14,4 +14,4 @@ TTS==0.22.0
 
 # Starlette 1.x changed TemplateResponse's signature; the app uses the
 # request-first API required by FastAPI 0.165.
-starlette>=1.6,<2
+starlette>=1.10.0,<2
