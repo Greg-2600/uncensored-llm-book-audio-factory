@@ -9,7 +9,7 @@ pydantic-settings==2.16.3
 python-dotenv==1.2.4
 markdown==3.11.4
 weasyprint==70.0
-xhtml2pdf==0.2.28
+xhtml2pdf==0.2.29
 TTS==0.22.0
 
 # Starlette 1.x changed TemplateResponse's signature; the app uses the
