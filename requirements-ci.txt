@@ -12,4 +12,4 @@ pydantic-settings==2.16.4
 python-dotenv==1.2.4
 markdown==3.11.4
 xhtml2pdf==0.2.29
-starlette>=1.10.0,<2
+starlette>=1.11.2,<2
